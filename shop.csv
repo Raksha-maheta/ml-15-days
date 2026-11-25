@@ -1,0 +1,8 @@
+items,category,price,qty,sold_date
+Choli,rental,250,5,2026-10-01
+dupatta,sale,120,20,2026-10-01
+lehenga,rental,900,3,2026-10-02
+choli,rental,350,5,2026-10-03
+saree,sale,1200,,2026-10-03
+dupatta,sale,,20,2026-10-04
+choli,rental,350,5,2026-10-04

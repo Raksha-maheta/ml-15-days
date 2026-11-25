@@ -1,0 +1,6 @@
+items,category,price,quantity,sold_date,total,price_with_gst
+Choli,rental,250.0,5.0,2026-10-01,1250.0,262.5
+dupatta,sale,120.0,20.0,2026-10-01,2400.0,126.0
+lehenga,rental,900.0,3.0,2026-10-02,2700.0,945.0
+choli,rental,350.0,5.0,2026-10-03,1750.0,367.5
+choli,rental,350.0,5.0,2026-10-04,1750.0,367.5
